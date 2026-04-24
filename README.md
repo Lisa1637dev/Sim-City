@@ -1,18 +1,82 @@
-# React + Vite
+<div align="center">
+  <h1>🏙️ City Pulse — Sim City</h1>
+  <p><strong>A 3D city simulation with real-time data analytics, forecasting, and urban modeling</strong></p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge"/>
 
-Currently, two official plugins are available:
+  <br/><br/>
+  <a href="https://sim-city-alpha.vercel.app">🌐 Live Demo</a> &nbsp;•&nbsp;
+  <a href="https://github.com/kunal202426/Sim-City/issues">🐛 Report Bug</a>
+</div>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📖 Overview
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+City Pulse is an interactive 3D city simulation built with React, TypeScript, and Three.js. It models urban zones (residential, commercial, industrial) in real time, simulates demand allocation, and provides an analytics dashboard with forecasting and anomaly detection.
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🏙️ **3D City Grid** — Interactive zone mesh with dynamic lighting and road network
+- 📊 **Analytics Dashboard** — Real-time population, demand, and resource metrics
+- 🔮 **Forecast Engine** — Predictive trends for city growth and resource consumption
+- ⚠️ **Anomaly Detection** — Automatic flagging of unusual urban patterns
+- 📈 **Correlation Analysis** — Cross-metric insights between zones
+- 🎛️ **Demand Sliders** — Manual allocation of residential, commercial, and industrial demand
+- 💡 **Dynamic Lighting** — Day/night cycle affecting city visuals
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Frontend | React 19, TypeScript, Vite |
+| 3D Rendering | Three.js, React Three Fiber |
+| State Management | Zustand |
+| Styling | Tailwind CSS |
+| Deployment | Vercel |
+
+---
+
+## 🚀 Getting Started
+
+```bash
+# Clone the repo
+git clone https://github.com/kunal202426/Sim-City.git
+cd Sim-City
+
+# Install dependencies
+npm install
+
+# Run dev server
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── engine/          # SimulationEngine, InsightEngine, ForecastEngine
+├── scene/           # 3D components (RoadNetwork, ZoneMesh, Lighting)
+├── ui/              # HUD, AnalyticsPanel
+├── store/           # Zustand state (simStore)
+├── config/          # City grid configuration
+└── landing/         # Landing page
+```
+
+---
+
+## 📄 License
+
+MIT © [Kunal Mathur](https://github.com/kunal202426)
